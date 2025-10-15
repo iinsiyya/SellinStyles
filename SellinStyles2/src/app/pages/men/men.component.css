@@ -1,0 +1,38 @@
+/* Slide-in from left on mobile */
+.filter-section {
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Hidden initially on mobile */
+@media (max-width: 991px) {
+    .filter-section {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 100%;
+        width: 250px;
+        z-index: 1050;
+        transform: translateX(-100%);
+        background-color: #f8f9fa;
+        /* same as bg-light */
+        overflow-y: auto;
+        padding: 1rem;
+        box-shadow: 2px 0 5px rgba(0, 0, 0, 0.2);
+    }
+
+    .slide-in {
+        transform: translateX(0);
+    }
+
+    .slide-out {
+        transform: translateX(-100%);
+    }
+}
+
+.btn-secondary{
+    background-color: #7b5a44;
+}
+
+.btn-coffee{
+    text-align:right;
+}

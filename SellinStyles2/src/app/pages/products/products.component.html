@@ -1,0 +1,50 @@
+<div class="container py-5">
+
+    <!-- Loading state -->
+    <div *ngIf="loading" class="text-center">
+        <h4>Loading product...</h4>
+    </div>
+
+    <!-- Error state -->
+    <div *ngIf="error && !loading" class="text-center">
+        <h4>Product not found</h4>
+        <p>Please select a product from the items page.</p>
+    </div>
+
+    <!-- Product Details -->
+    <div *ngIf="!loading && !error" class="row justify-content-center">
+
+        <!-- Product Image -->
+        <div class="col-md-5 text-center">
+            <img [src]="p?.pimg || 'assets/default.png'" class="img-fluid mb-3 rounded shadow-sm"
+                alt="{{ p?.pname || 'Product' }}">
+        </div>
+
+        <!-- Product Info -->
+        <div class="col-md-6">
+            <h2 class="fw-bold">{{ p?.pname || 'Unnamed Product' }}</h2>
+            <p class="text-muted">Price: ₹{{ p?.price || '0' }}</p>
+            <p>{{ p?.dname || 'No description available' }}</p>
+
+            <p><strong>Category:</strong> {{ p?.category || 'N/A' }}</p>
+            <p><strong>Subcategory:</strong> {{ p?.cname || 'N/A' }}</p>
+            <p *ngIf="p?.gender"><strong>Gender:</strong> {{ p?.gender }}</p>
+
+            <!-- Size selection -->
+            <div class="mb-3">
+                <label for="size" class="form-label">Size</label>
+                <select id="size" class="form-select w-50" [(ngModel)]="p.size">
+                    <option value="" disabled>Select Size</option>
+                    <option *ngFor="let s of ['S','M','L','XL']">{{ s }}</option>
+                </select>
+            </div>
+
+            <!-- Action Buttons -->
+            <div class="d-flex gap-3 mt-3">
+                <button class="btn btn-warning px-4" (click)="addToCart()">Add to Cart</button>
+                <button class="btn btn-success px-4" (click)="buyNow()">Buy Now</button>
+            </div>
+        </div>
+
+    </div>
+</div>

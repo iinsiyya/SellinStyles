@@ -1,0 +1,23 @@
+<div class="profile-page container py-5">
+    <h2 class="text-center mb-5">My Profile</h2>
+
+    <div class="card mx-auto p-4 shadow-sm" style="max-width: 500px; background-color: #fff5ee;">
+        <div class="mb-3 text-center">
+            <h4>{{ user.firstName }} {{ user.lastName }}</h4>
+            <p>{{ user.email }}</p>
+            <p>{{ user.contactNo }}</p>
+        </div>
+
+        <hr>
+
+        <div class="about-us mb-3">
+            <h5>About Us</h5>
+            <p>SellinStyles is your go-to online fashion store bringing trendsetting designs at affordable prices.
+                Explore our collections and elevate your style every day.</p>
+        </div>
+
+        <div class="text-center">
+            <a routerLink="/help1" class="btn btn-outline-dark rounded-pill">Need Help?</a>
+        </div>
+    </div>
+</div>

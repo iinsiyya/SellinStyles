@@ -1,0 +1,76 @@
+.cart-title {
+    font-family: 'Abril Fatface', serif;
+    color: #5c4033;
+    letter-spacing: 1px;
+}
+
+.table {
+    background-color: #fffaf5;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-header {
+    background-color: #c7a17a;
+    color: white;
+    font-weight: 600;
+}
+
+.product-img {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.quantity-input {
+    width: 70px;
+    text-align: center;
+    border: 1px solid #c2a28a;
+    border-radius: 5px;
+    padding: 5px;
+    outline: none;
+}
+
+.quantity-input:focus {
+    border-color: #a37552;
+}
+
+.cart-summary h4 {
+    color: #4a2c17;
+    font-weight: 600;
+}
+
+.checkout-btn {
+    background-color: #a67b5b;
+    color: white;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.checkout-btn:hover {
+    background-color: #8b5e3c;
+    transform: scale(1.05);
+}
+
+.empty-cart h5 {
+    color: #6f4e37;
+}
+
+.btn-shop {
+    background-color: #d7b89a;
+    color: #4a2c17;
+    border-radius: 8px;
+    padding: 8px 18px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-shop:hover {
+    background-color: #c19a6b;
+    color: white;
+}

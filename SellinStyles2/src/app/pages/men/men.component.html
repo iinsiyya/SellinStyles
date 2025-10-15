@@ -1,0 +1,82 @@
+<div class="container py-5">
+  <h2 class="mb-4 text-center heading">Men's Collection</h2>
+
+  <div class="row">
+    <!-- Toggle button for mobile -->
+    <div class="col-12 d-lg-none mb-3">
+      <button class="btn btn-coffee w-100" (click)="toggleFilters()">
+        {{ showFilters ? 'Hide Filters' : 'Show Filters' }}
+      </button>
+    </div>
+
+    <!-- Left Filter Sidebar -->
+    <div class="col-lg-3 col-md-4 mb-4">
+      <!-- Slide-in sidebar on mobile -->
+      <div class="filter-section p-3 rounded shadow-sm bg-light" [class.slide-in]="showFilters"
+        [class.slide-out]="!showFilters && isMobile()">
+
+        <h5 class="mb-3">Filters</h5>
+
+        <!-- Category Filter -->
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Category</label>
+          <select class="form-select" [(ngModel)]="selectedCategory" (change)="applyFilters()">
+            <option value="">All</option>
+            <option *ngFor="let c of categories" [value]="c">{{ c }}</option>
+          </select>
+        </div>
+
+        <!-- Size Filter -->
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Size</label>
+          <select class="form-select" [(ngModel)]="selectedSize" (change)="applyFilters()">
+            <option value="">All</option>
+            <option *ngFor="let s of sizes" [value]="s">{{ s }}</option>
+          </select>
+        </div>
+
+        <!-- Price Filter -->
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Price Range</label>
+          <select class="form-select" [(ngModel)]="selectedPrice" (change)="applyFilters()">
+            <option value="">All</option>
+            <option value="0-499">Below ₹500</option>
+            <option value="500-999">₹500 - ₹999</option>
+            <option value="1000-1999">₹1000 - ₹1999</option>
+            <option value="2000-99999">Above ₹2000</option>
+          </select>
+        </div>
+
+        <!-- Sort Filter -->
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Sort By</label>
+          <select class="form-select" [(ngModel)]="sortBy" (change)="applyFilters()">
+            <option value="">Default</option>
+            <option value="low-high">Price: Low to High</option>
+            <option value="high-low">Price: High to Low</option>
+          </select>
+        </div>
+
+        <button class="btn btn-secondary w-100" (click)="resetFilters()">Reset Filters</button>
+      </div>
+    </div>
+
+    <!-- Products Grid -->
+    <div class="col-lg-9 col-md-8">
+      <div class="row g-4">
+        <div class="col-md-4 col-sm-6" *ngFor="let item of filteredItems">
+          <div class="card h-100 shadow-sm product-card">
+            <img [src]="item.img" class="card-img-top" alt="{{ item.name }}"
+              style="width:100%; aspect-ratio:4/5; object-fit:cover;">
+            <div class="card-body text-center">
+              <h5 class="card-title fw-bold">{{ item.name }}</h5>
+              <p class="card-text text-muted">{{ item.category }} | {{ item.size }}</p>
+              <p class="card-text fw-semibold">₹{{ item.price }}</p>
+              <a [routerLink]="item.link" class="btn btn-coffee w-100">Buy Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

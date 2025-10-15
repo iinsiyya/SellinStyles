@@ -1,0 +1,30 @@
+.kids-page {
+    background-color: #f5efe6;
+    /* light coffee/beige background */
+    color: #4b3832;
+    /* dark coffee text */
+}
+
+.kids-page h1 {
+    color: #3e2f2f;
+    font-weight: bold;
+}
+
+.card {
+    border: none;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.btn-outline-dark {
+    border-color: #b58b6f;
+    color: #4b3832;
+}
+
+.btn-outline-dark:hover {
+    background-color: #b58b6f;
+    color: #fff;
+}

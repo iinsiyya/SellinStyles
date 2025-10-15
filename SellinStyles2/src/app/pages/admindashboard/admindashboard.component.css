@@ -1,0 +1,86 @@
+.admindashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background-color: #A67B5B;
+    /* coffee brown */
+    color: white;
+    transition: all 0.3s;
+    min-height: 100vh;
+    padding-top: 1rem;
+}
+
+.sidebar.closed {
+    width: 0;
+    overflow: hidden;
+}
+
+.nav-link {
+    color: white;
+    display: block;
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+}
+
+.nav-link:hover {
+    background-color: #472e23;
+    /* slightly darker coffee on hover */
+    border-radius: 5px;
+}
+
+/* Main Content */
+.main-content {
+    flex-grow: 1;
+    padding: 1rem 2rem;
+    transition: margin-left 0.3s;
+}
+
+/* Toggle button */
+.toggle-btn {
+    display: none;
+}
+
+/* Summary cards */
+.summary-card {
+    background-color: #f8f9fa;
+    border-radius: 10px;
+}
+.right-section {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+/* Table hover */
+.table-hover tbody tr:hover {
+    background-color: #f2f2f2;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .sidebar {
+        position: fixed;
+        z-index: 1000;
+        height: 100%;
+    }
+
+    .sidebar.closed {
+        transform: translateX(-100%);
+    }
+
+    .main-content {
+        padding: 1rem;
+    }
+
+    .toggle-btn {
+        display: inline-block;
+    }
+}
+
+th{
+    background-color: #A67B5B;
+}

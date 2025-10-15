@@ -1,0 +1,85 @@
+<div class="container mt-4">
+
+    <h2 class="mb-3 text-center">
+        shop
+    </h2>
+
+    <!-- Search bar above products -->
+    <div class="row mb-4">
+        <div class="col-12">
+            <h5>🔍︎Search</h5>
+            <input type="text" class="form-control" placeholder="Search description e.g. cotton, slim fit..."
+                [(ngModel)]="descriptionFilter" (input)="applyFilters()" />
+        </div>
+    </div>
+
+    <div class="row">
+        <!-- Toggle button for mobile -->
+        <div class="col-12 d-md-none mb-3 text-center">
+            <button class="btn btn-coffee w-100" (click)="toggleFilters()"
+                style="background-color:#8b5e3c; color:white;">
+                {{ showFilters ? 'Hide Filters' : 'Show Filters' }}
+            </button>
+        </div>
+
+        <!-- Filter Sidebar -->
+        <div class="col-md-3 mb-4">
+            <div class="filter-bar p-3 rounded shadow-sm bg-light" [class.d-none]="isMobile() && !showFilters">
+
+                <div class="row g-3 align-items-center">
+                    <!-- CATEGORY -->
+                    <div class="col-12">
+                        <label class="form-label fw-semibold">Category</label>
+                        <select class="form-select" [(ngModel)]="selectedCategory" (change)="onCategoryChange()">
+                            <option value="">All</option>
+                            <option *ngFor="let c of categories" [value]="c">{{ c }}</option>
+                        </select>
+                    </div>
+
+                    <!-- SUBCATEGORY -->
+                    <div class="col-12" *ngIf="subcategories.length > 0">
+                        <label class="form-label fw-semibold">Subcategory</label>
+                        <select class="form-select" [(ngModel)]="selectedSubcategory" (change)="applyFilters()">
+                            <option value="">All</option>
+                            <option *ngFor="let sub of subcategories" [value]="sub">{{ sub }}</option>
+                        </select>
+                    </div>
+
+                    <!-- SIZE -->
+                    <div class="col-12">
+                        <label class="form-label fw-semibold">Size</label>
+                        <select class="form-select" [(ngModel)]="selectedSize" (change)="applyFilters()">
+                            <option value="">All</option>
+                            <option *ngFor="let s of sizes" [value]="s">{{ s }}</option>
+                        </select>
+                    </div>
+
+                    <button class="btn w-100 mt-3" (click)="resetFilters()" style="background-color:rgb(142, 151, 103); color:white;">
+                        Reset Filters
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Products Grid -->
+        <div class="col-md-9">
+            <div class="row justify-content-evenly">
+                <div *ngFor="let p of filteredProducts" class="card mb-4" style="width: 18rem;">
+                    <img [src]="p.pimg || 'assets/default.png'" alt="{{ p.pname || 'Product' }}">
+                    <div class="card-body text-center">
+                        <h5>{{ p.pname || 'Unnamed Product' }}</h5>
+                        <p>{{ p.category || 'N/A' }} | {{ p.cname || 'N/A' }}</p>
+                        <p>{{ p.dname || 'No description' }}</p>
+                        <p>₹{{ p.price || 0 }}</p>
+
+                    <button *ngIf="email" class="btn w-100" style="background-color:#8b5e3c; color:white;" (click)="addToCart(p)">
+                        Add to cart
+                    </button>
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

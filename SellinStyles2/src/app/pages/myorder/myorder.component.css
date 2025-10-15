@@ -1,0 +1,53 @@
+.order-img {
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #d7b89a;
+    /* beige outline */
+}
+
+table.table {
+    background-color: #fffaf5;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+table thead {
+    background-color: #d7b89a;
+    /* beige header */
+    color: #4a2c17;
+    font-weight: 600;
+}
+
+.btn-warning {
+    background-color: #d7b89a;
+    color: #4a2c17;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 0.5rem 1.2rem;
+    border: none;
+    transition: all 0.3s ease;
+}
+
+.btn-warning:hover {
+    background-color: #c6a27d;
+    color: #fff;
+}
+.about-us {
+    background-color: #f8ede3;
+    border-radius: 10px;
+    padding: 30px;
+    color: #4a2c17;
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #a77958;
+        color: #fffaf5;
+}
+
+.about-us h3 {
+    font-family: 'Abril Fatface', cursive;
+    margin-bottom: 15px;
+    color: #ffffff;
+}

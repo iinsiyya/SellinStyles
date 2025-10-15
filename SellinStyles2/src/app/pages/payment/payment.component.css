@@ -1,0 +1,36 @@
+.payment-page {
+    font-family: 'Poppins', sans-serif;
+    color: #4b3621;
+}
+
+.payment-page h2 {
+    color: #6f4e37;
+    font-weight: 700;
+}
+
+.card label {
+    font-weight: 500;
+    color: #5a3e2b;
+}
+
+.form-control {
+    border: 1.5px solid #c2a28a;
+    background-color: #fffaf5;
+}
+
+.form-control:focus {
+    border-color: #b08968;
+    box-shadow: 0 0 5px rgba(176, 137, 104, 0.4);
+}
+
+.btn-warning {
+    background-color: #d7b89a;
+    border: none;
+    color: #4a2c17;
+    font-weight: 600;
+}
+
+.btn-warning:hover {
+    background-color: #c6a27d;
+    color: #fff;
+}

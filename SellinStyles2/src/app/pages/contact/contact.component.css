@@ -1,0 +1,22 @@
+.contact-page {
+    font-family: 'Poppins', sans-serif;
+}
+
+h1.display-4 {
+    color: #4b3621;
+    /* coffee shade */
+}
+
+.lead {
+    color: #7b5a44;
+}
+
+form .btn-primary {
+    background-color: #8b5e3c;
+    border: none;
+    font-weight: 600;
+}
+
+form .btn-primary:hover {
+    background-color: #6a4428;
+}

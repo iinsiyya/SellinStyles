@@ -1,0 +1,37 @@
+/* styles.css */
+.navbar {
+    background-color: #A67B5B;
+    padding: 1rem 0;
+    font-family: 'Poppins', sans-serif;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    font-size: 1.8rem;
+    color: #fff;
+}
+
+.navbar-brand:hover {
+    color: #fff8f0;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 600;
+    font-size: 1.1rem;
+    color: #fff;
+    margin-left: 0.5rem;
+    margin-right: 0.5rem;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #fff8f0;
+}
+
+.navbar-toggler {
+    border-color: #fff;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='rgba(255,255,255,1)' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}

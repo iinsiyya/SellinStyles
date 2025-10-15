@@ -1,0 +1,202 @@
+/* Container spacing */
+.row.justify-content-evenly {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+/* Product card */
+.row.justify-content-evenly .card {
+    background-color: #fff;
+    /* white card */
+    border-radius: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+    padding: 0.5rem;
+    text-align: center;
+    font-family: 'Poppins', sans-serif;
+    width: 18rem;
+    /* fixed card width */
+}
+
+/* Card hover effect */
+.row.justify-content-evenly .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Product image with 4:5 aspect ratio */
+.row.justify-content-evenly .card img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    /* keeps 4:5 ratio */
+    object-fit: cover;
+    border-radius: 0.5rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Product name */
+.row.justify-content-evenly .card h5 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #6f4e37;
+    /* primary coffee tone */
+    margin: 0.3rem 0;
+}
+
+/* Product details */
+.row.justify-content-evenly .card p {
+    font-size: 0.9rem;
+    color: #4b3621;
+    /* darker coffee for text */
+    margin: 0.2rem 0;
+}
+
+/* Price */
+.row.justify-content-evenly .card p:last-child {
+    font-weight: 700;
+    color: #d2691e;
+    /* accent coffee */
+    font-size: 1rem;
+}
+
+/* Responsive cards */
+@media (max-width: 768px) {
+    .row.justify-content-evenly .card {
+        width: 45%;
+    }
+}
+
+@media (max-width: 576px) {
+    .row.justify-content-evenly .card {
+        width: 90%;
+    }
+    /* Coffee-themed buttons with spacing */
+.row.justify-content-evenly .card .btn-coffee {
+    background-color: #6f4e37; /* coffee tone */
+    color: #fff;               /* white text */
+    border: none;
+    padding: 0.5rem 0.8rem;
+    margin-top: 0.5rem;
+    margin-right: 0.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background-color 0.3s;
+    display: inline-block;
+    width: calc(50% - 0.25rem); /* two buttons per row with gap */
+    text-align: center;
+}
+
+.row.justify-content-evenly .card .btn-coffee:last-child {
+    margin-right: 0; /* remove right margin for last button */
+}
+
+.row.justify-content-evenly .card .btn-coffee:hover {
+    background-color: #5a3b2b; /* darker coffee on hover */
+    color: #fff;
+}
+
+/* Responsive: stack buttons on small screens */
+@media (max-width: 576px) {
+    .row.justify-content-evenly .card .btn-coffee {
+        width: 100%;
+        margin-right: 0;
+    }
+}
+/* 🟤 FILTER BAR STYLING */
+.filter-bar {
+    background-color: #fdf8f4;
+    border: 2px solid #e0cdbb;
+    border-radius: 12px;
+    padding: 1.5rem;
+    box-shadow: 0 4px 10px rgba(111, 78, 55, 0.1);
+}
+
+/* Label styling */
+.filter-bar label {
+    font-weight: 600;
+    color: #4b3621;
+    margin-bottom: 0.4rem;
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+}
+
+/* Dropdowns and input boxes */
+.filter-bar select,
+.filter-bar input {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 1.8px solid #d2b79c;
+    border-radius: 8px;
+    background-color: #fff;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+    font-family: 'Poppins', sans-serif;
+    color: #4b3621;
+}
+
+.filter-bar select:focus,
+.filter-bar input:focus {
+    border-color: #6f4e37;
+    box-shadow: 0 0 5px rgba(111, 78, 55, 0.3);
+    outline: none;
+}
+
+/* Add subtle hover for dropdowns */
+.filter-bar select:hover,
+.filter-bar input:hover {
+    border-color: #b2906b;
+}
+
+/* 🟤 CARD STYLING */
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background-color: #fff;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+/* Card image */
+.card img {
+    height: 230px;
+    object-fit: cover;
+}
+
+/* Buttons */
+.btn-coffee {
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 0.6rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.btn-coffee:hover {
+    background-color: #563727;
+}
+
+/* Responsive grid */
+@media (max-width: 768px) {
+    .filter-bar {
+        padding: 1rem;
+    }
+
+    .row.g-3>div {
+        margin-bottom: 1rem;
+    }
+}
+}

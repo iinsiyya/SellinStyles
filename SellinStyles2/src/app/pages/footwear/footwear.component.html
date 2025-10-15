@@ -1,0 +1,20 @@
+<div class="container footwear-page py-5">
+    <div class="text-center mb-5">
+        <h1 class="display-4">Footwear</h1>
+        <p class="lead">Comfortable and stylish shoes for every occasion</p>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4 mb-4" *ngFor="let shoe of footwearItems">
+            <div class="card h-100 text-center">
+                <img [src]="shoe.image" class="card-img-top" alt="{{shoe.name}}">
+                <div class="card-body">
+                    <h5 class="card-title">{{shoe.name}}</h5>
+                    <p class="card-text">{{shoe.description}}</p>
+                    <p class="card-text"><strong>Price: ₹{{shoe.price}}</strong></p>
+                    <a [routerLink]="shoe.link" class="btn btn-outline-dark">View</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

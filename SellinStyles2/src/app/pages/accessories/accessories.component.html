@@ -1,0 +1,20 @@
+<div class="container accessories-page py-5">
+    <div class="text-center mb-5">
+        <h1 class="display-4">Accessories</h1>
+        <p class="lead">Complete your look with trendy bags, jewelry, and more</p>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4 mb-4" *ngFor="let item of accessoriesItems">
+            <div class="card h-100 text-center">
+                <img [src]="item.image" class="card-img-top" alt="{{item.name}}">
+                <div class="card-body">
+                    <h5 class="card-title">{{item.name}}</h5>
+                    <p class="card-text">{{item.description}}</p>
+                    <p class="card-text"><strong>Price: ₹{{item.price}}</strong></p>
+                    <a [routerLink]="item.link" class="btn btn-outline-dark">View</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

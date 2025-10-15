@@ -1,0 +1,14 @@
+<div class="container mt-4">
+    <h2 class="text-center mb-3">My Orders</h2>
+
+    <div *ngIf="myorder.length === 0" class="text-center">
+        <p>You have not placed any orders yet.</p>
+    </div>
+
+    <div *ngFor="let order of myorder" class="order-card card mb-3 p-3 shadow-sm">
+        <h4>Order #{{ order.orderId }}</h4>
+        <p>Date: {{ order.orderDate | date:'short' }}</p>
+        <p><strong>Total: ₹{{ order.totalAmount }}</strong></p>
+        <p>Status: {{ order.status }}</p>
+    </div>
+</div>

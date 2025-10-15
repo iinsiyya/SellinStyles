@@ -1,0 +1,45 @@
+<div class="product-container">
+    <h2>{{ editMode ? 'Edit Product' : 'Add New Product' }}</h2>
+
+    <form (ngSubmit)="onSubmit()" #productForm="ngForm">
+
+        <label>Product Name:</label>
+        <input type="text" name="pname" [(ngModel)]="p.pname" required pattern="[A-Za-z0-9 ]+">
+
+        <label>Category:</label>
+        <input type="text" name="category" [(ngModel)]="p.category" required>
+
+        <label>Subcategory:</label>
+        <input type="text" name="cname" [(ngModel)]="p.cname" required>
+
+        <label>Description:</label>
+        <input type="text" name="dname" [(ngModel)]="p.dname" required pattern="[A-Za-z0-9 ]+">
+
+        <label>Size:</label>
+        <input type="text" name="size" [(ngModel)]="p.size">
+
+        <label>Gender:</label>
+        <select name="gender" [(ngModel)]="p.gender" required>
+            <option value="">Select</option>
+            <option value="Men">Female</option>
+            <option value="Women">Male</option>
+
+        </select>
+
+        <label>Price:</label>
+        <input type="number" name="price" [(ngModel)]="p.price" required>
+
+        <label>Product Image Path:</label>
+        <input type="text" name="pimg" [(ngModel)]="p.pimg" required>
+
+        <!-- Preview the image -->
+        <div *ngIf="p.pimg" class="preview">
+            <p>Preview:</p>
+            <img [src]="p.pimg" alt="Product Image" width="120">
+        </div>
+
+        <button type="submit">
+            {{ editMode ? 'Update Product' : 'Add Product' }}
+        </button>
+    </form>
+</div>

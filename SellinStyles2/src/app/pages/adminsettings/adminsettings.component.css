@@ -1,0 +1,13 @@
+.container {
+    max-width: 700px;
+}
+
+.btn-coffee {
+    background-color: #6f4e37;
+    color: white;
+    border: none;
+}
+
+.btn-coffee:hover {
+    background-color: #593c2f;
+}

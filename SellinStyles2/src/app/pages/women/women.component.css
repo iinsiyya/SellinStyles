@@ -1,0 +1,41 @@
+.women-page {
+    background-color: #fdf7f2;
+    color: #4a3323;
+    border-radius: 10px;
+}
+
+h1 {
+    color: #5a3a27;
+    font-weight: 600;
+}
+
+.product-card {
+    border: none;
+    background-color: #fff9f4;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(90, 58, 39, 0.2);
+}
+
+.card-title {
+    color: #5a3a27;
+    font-weight: 500;
+}
+
+.card-text {
+    color: #9b7453;
+}
+
+.btn-coffee {
+    background-color: #a0714d;
+    color: #fff;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-coffee:hover {
+    background-color: #7d5438;
+}

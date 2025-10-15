@@ -1,0 +1,77 @@
+<div class="home-container text-center">
+    <div class="overlay">
+        <h1 class="display-4 fw-bold mb-3">Welcome to Sellin Styles</h1>
+        <p style="background-color:rgb(218, 167, 120);text-align:center;padding:10px;"class="lead mb-4">Elevate the everyday with a touch of timeless flair.</p>
+    </div>
+</div>
+
+    <div id="carouselExample" class="carousel slide" data-bs-ride="carousel" data-bs-interval="1500">
+
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true"
+            aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+    </div>
+
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="assets/home/home1.jpeg" class="d-block w-100" alt="Slide 1">
+            <div class="carousel-caption d-none d-md-block">
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="assets/home/home2.jpeg" class="d-block w-100" alt="Slide 2">
+            <div class="carousel-caption d-none d-md-block">
+               
+            </div>
+        </div>
+        <div class="carousel-item">
+            <img src="assets/home/home3.jpeg" class="d-block w-100" alt="Slide 3">
+            <div class="carousel-caption d-none d-md-block">
+               
+            </div>
+        </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+</div><div class="container mt-5">
+    <h2 class="text-center mb-4" style="color:#4b3621;">Our Categories</h2>
+
+    <div class="row" *ngFor="let category of categories">
+        <h4 class="category-title mt-4">{{ category.name }}</h4>
+
+        <div class="col-md-2 col-sm-4 col-6 mb-4" *ngFor="let product of category.products">
+            <div class="card product-card">
+                <img [src]="product.image" class="card-img-top" alt="{{ product.name }}">
+                <div class="card-body text-center">
+                    <h6 class="card-title">{{ product.name }}</h6>
+                    <p class="card-text">₹{{ product.price }}</p>
+                    <a routerLink="/items" class="btn btn-sm btn-coffee">View all</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer mt-5 p-4 text-center text-light">
+    <div class="container">
+        <p><strong>About Us:</strong> SellinStyles is your go-to online fashion store bringing trendsetting designs at
+            affordable prices.</p>
+        <p><strong>Contact:</strong> support:sellinstyles.com | +91-99999 99999</p>
+        <hr class="bg-light">
+        <h3>Powered by</h3> 
+
+        <p>Insiyya | Ziya | Nandini</p>
+        <p>2025 SellinStyles. Designed with Love for fashion lovers.</p>
+    </div>
+</footer>

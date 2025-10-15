@@ -1,0 +1,59 @@
+/* Navbar compact style */
+.navbar {
+    padding: 0.4rem 1rem;
+    /* smaller overall height */
+}
+
+.navbar-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.6rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #fff8f0 !important;
+    text-shadow: 1px 1px 2px rgba(70, 40, 20, 0.5);
+}
+
+.navbar-nav .nav-link {
+    font-size: 0.9rem;
+    /* smaller link text */
+    margin-right: 8px;
+    padding: 4px 8px;
+    color: #fff8f0 !important;
+    transition: color 0.3s ease;
+}
+
+.navbar-nav .nav-link:hover {
+    color: #ffebcd !important;
+    /* lighter on hover */
+}
+
+/* Search bar smaller and neat */
+form.d-flex .form-control {
+    width: 160px;
+    /* smaller width */
+    height: 32px;
+    /* smaller height */
+    border: 1.2px solid #c2a28a;
+    border-radius: 6px;
+    background-color: #fffaf5;
+    padding: 0.2rem 0.6rem;
+    font-size: 0.85rem;
+}
+
+form.d-flex .btn {
+    background-color: #d7b89a;
+    color: #4a2c17;
+    border: none;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 0.2rem 0.6rem;
+    /* smaller button */
+    font-size: 0.85rem;
+    line-height: 1.1;
+    transition: all 0.3s ease;
+}
+
+form.d-flex .btn:hover {
+    background-color: #c6a27d;
+    color: #fff;
+}

@@ -1,0 +1,58 @@
+.help1-page {
+    font-family: 'Poppins', sans-serif;
+    color: #4b3621;
+}
+
+.help1-page h2 {
+    color: #6f4e37;
+    font-weight: 700;
+}
+
+.help1-page h4 {
+    color: #5a3e2b;
+    font-weight: 600;
+}
+
+.accordion-button {
+    background-color: #fff5ee;
+    color: #4b3621;
+    font-weight: 500;
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+.accordion-body {
+    background-color: #fffaf5;
+    color: #5a3e2b;
+}
+
+.returns-section p,
+.shipping-section p,
+.terms-section p,
+.contact-section p {
+    color: #000000;
+        line-height: 1.6;
+}
+
+.contact-section h4 {
+    color:#ffffff;
+    margin-top: 30px;
+}
+.contact-section {
+    background-color: #f8ede3;
+    border-radius: 10px;
+    padding: 30px;
+    color: #4a2c17;
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #a47c5f;
+    color: #fffaf5;
+}
+
+.contact-section h3 {
+    font-family: 'Abril Fatface', cursive;
+    margin-bottom: 15px;
+    color: #ffffff;
+}

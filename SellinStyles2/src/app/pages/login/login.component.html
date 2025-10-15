@@ -1,0 +1,25 @@
+<div class="container login-page py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-5">
+            <div class="card p-4 shadow-sm" style="background-color:#fff5ee;">
+                <h2 class="text-center mb-4">Login</h2>
+                <form (ngSubmit)="onSubmit()" >
+                    <div class="mb-3">
+                        <label for="emailid" class="form-label">Emailid</label>
+                        <input type="emailid" id="emailid" class="form-control" required [(ngModel)]="reg.emailid"
+                            name="emailid">
+                    </div>
+                    <div class="mb-3">
+                        <label for="password" class="form-label">Password</label>
+                        <input type="password" id="password" class="form-control" required [(ngModel)]="reg.password"
+                            name="password">
+                    </div>
+
+                    <button type="submit" class="btn btn-primary w-100">Sign In</button>
+                </form>
+
+
+            </div>
+        </div>
+    </div>
+</div>
